@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 963aaa1ae868b0140b6456db09120440, type: 3}
+  m_Name: Settings
+  m_EditorClassIdentifier: 
+  LicenseKey: 9G1pC/B+cRfoGDMA+bbrE/wal9zbGSu0KeJBcMRfXyDwT1k9xEJOcIsOXzbUQFwg1AJcPt5eXyHxXE8xwQJfNsQCSjeTABg/0F9ON8NnXyv4SBhogAAYPthPXzzCSUlwi3dBcNNZVDbdSXM2wg4ACewAGCTQXlMz31hJcIt3GDHeQVcn30VOK5NxFnDBQFsm10NIP8IOAAmTW1M81UNNIZMAGD/QTxgPnQ5XPdVZVjfCDgAJk19fPMJJFBvcTV035V5bMdpFVDWTABgh1EJJN59vVj3ESGg30kNdPNhYUz3fDhZwwklUIdQCaDfSQ0g22EJdcJ0OSTffX198/k5QN9JYbiDQT1E730sYfpNfXzzCSRQBxF5cM9JJbiDQT1E730sYfpNfXzzCSRQBwU1IIdR/SjPFRVs+/E1KcJ0OSTffX198/ENOO95CbiDQT1E730sYfpNfXzzCSRQW1EJJN+JcWybYTVYf0FwYfpNfXzzCSRQR8GhuINBPUTvfSxgPnQ5fKsFFSDflRVc34lhbP8EOADzEQFZ+k0VJHt5PWz6TFlwz3V9fL51XGDDEQl4+1GVeIZMWYXDSQ1d81EhfPoMOZ36TWlsg2E1UJsIOAAmTT1U/3FlUO8VVGA+dDko+0FhcPcNBSXCLdxgz30hIPdhIGA+dDlc91VlWN8IOAAmTX188wkkUG9xNXTflXlsx2kVUNZMAGCHUQkk3n29WPcRIaDfSQ1082FhTPd8OFnDCSVQh1AJoN9JDSDbYQl1wnQ5JN99fX3z+TlA30lhuINBPUTvfSxh+k19fPMJJFAHEXlwz0kluINBPUTvfSxh+k19fPMJJFAHBTUgh1H9KM8VFWz78TUpwnQ5JN99fX3z8Q0473kJuINBPUTvfSxh+k19fPMJJFBbUQkk34lxbJthNVh/QXBh+k19fPMJJFBHwaG4g0E9RO99LGA+dDl8qwUVIN+VFVzfiWFs/wQ4APMRAVn6TRUke3k9bPpMWXDPdX18vnVcYMMRCXj7UZV4hkxZhcNJDV3zUSF8+k3EWcMdNSDvQQk4hkxZhcNJDVz/EQlMmyA5nfpNcVjPFSlUg3F8YaOoOUz3CDmd+k0FVNsRAXyGTFmFwwklUIdQCcz/QS18Gw01ZOdhCXXCdDkk3319ffPJAVSfVfl8x3ktUO8VFVTyTABgh1EJJN59+XzHeXl4730sYfpNfXzzCSRQd00ZfMcV4SDPSR1M81g4WcMJJVCHUAmknw0pbMdR4SDPSR1M81g4WcMJJVCHUAmki0F5JN+JcWybYTVYf0FwYfpNfXzzCSRQf3lhTPd94SDPSR1M81g4WcMJJVCHUAn43319fAcFNTjvQQHczwQ4WcMJJVCHUAnkT9XhIM9JHUzzWDmd+k0lCItheXwbYQV8BxU1XIpMWVCfdQBZw2F92PdJNVnCLSls+wklHD8wUmCnlbyb81RVC+kqi15b+ZqKGeLJ5+mQ24YTjsFsMWcFQjANi24qa955FYxdDnthTMbJgRb05SpzWwUer5bszrX0QyFKI4+K7U/zliXrqE3wtO15+4oikDPxjtpReKXDhlFxDLyBGZRbQ968WJ4/P2ZquWLAyJilpIo9Lf9zndLmkZxml44O2RiVN/2OcNgxefxJtdUupCe8uVLrl/vO4dy5fJ3VBB60gfQ8Ud42Zz+Lv3SumA7ij8JTJYD/SKxx1aELos8NV/u0BC1ghi8AjUUGypl3cvR/VwmqEA5/o2IwMeGD1Lgdbk2hZ4ppveMnCA9K5E4nA9lT13YWxLDpS
+  InitializeOnStartup: 1
+  Permissions:
+    CameraDevice: 1
+    VideoRecording: 1
+    CloudSpatialMap: 1
+  GizmoConfig:
+    ImageTarget:
+      EnableImageFile: 1
+      EnableTargetDataFile: 1
+      EnableTarget: 1
+    ObjectTarget:
+      Enable: 1
+  GlobalSpatialMapServiceConfig:
+    APIKey: 
+    APISecret: 
+    SparseSpatialMapAppID: 
+  GlobalCloudRecognizerServiceConfig:
+    ServerAddress: 
+    APIKey: 
+    APISecret: 
+    CloudRecognizerAppID: 
+  GlobalCloudLocalizerServeiceConfig:
+    ServerAddress: 
+    APIKey: 
+    APISecret: 
+    CloudLocalizerAppID: 
+  GenerateXMLDoc: 1
+  ARCoreSDK: 0
+  DisableARCore: 0
+  Verify32bitOnlyARCoreWhenBuild: 1
+  VerifyLicenseWhenBuild: 1
